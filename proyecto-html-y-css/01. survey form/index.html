@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+</head>
+
+<body>
+    <h1 id="title">Cristiano o Messi</h1>
+    <p id="description">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque gravida dui et arcu ultrices, a rutrum est suscipit. Nulla vitae arcu ut mi suscipit lobortis. Mauris ut fringilla odio. Sed molestie elit blandit augue euismod elementum.
+    </p>
+
+    <form id="survey-form">
+        <label for="name" id="name-label">Name</label>
+        <input type="text" id="name" name="name" placeholder="ej, José" required />
+        <label for="email" id="email-label">Email</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required />
+        <label for="number" id="number-label">Number</label>
+        <input type="number" id="number" name="number" max="10" min="5" placeholder="5" required />
+
+        <label for="dropdown">Elige al mejor</label>
+        <select id="dropdown" name="dropdown">
+            <option value="cristiano">Cristiano</option>
+            <option value="messi">Messi</option>
+        </select>
+
+        <fieldset>
+            <legend>¿Equipo favorito?</legend>
+            <input type="radio" id="realmadrid" name="clubs" value="realmadrid">
+            <label for="realmadrid">Real Madrid</label>
+
+            <input type="radio" id="barcelona" name="clubs" value="barcelona">
+            <label for="barcelona">Barcelona FC</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>¿Trofeos mas importantes?</legend>
+            <input type="checkbox" id="champions" name="champions" value="champions">
+            <label for="champions">Champios</label>
+
+            <input type="checkbox" id="cupword" name="cupword" value="cupword">
+            <label for="cupword">Cup Word</label>
+
+            <input type="checkbox" id="balonor" name="balonor" value="balonor">
+            <label for="balonor">Balon or</label>
+        </fieldset>
+
+        <label for="elmejor">¿Por qué es el mejor para ti?</label>
+        <textarea id="elmejor" name="elmejor" rows="4" cols="50" required></textarea>
+
+        <button type="submit" id="submit">Submit</button>
+    </form>
+
+</body>
+</html>
